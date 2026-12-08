@@ -1,5 +1,7 @@
 # 在 Gemini CLI 中使用 ACE Music
 
+新安装使用 `gemini extensions install https://github.com/AceDataCloud/AceMusicMCP`。已有用户可运行 `gemini extensions update ace-music-by-ace-data-cloud`，按提示更新至迁移版，再检查更新以切换来源。保留原有的扩展名称和凭据设置。固定旧标签的安装请改用新仓库 URL。
+
 [English](../README.md)
 
 此插件连接 [ACE Music MCP](https://platform.acedata.cloud/documents/mcp-acemusic)。可按描述或自定义歌词创作歌曲、上传参考音频、翻唱一条自己的音轨、融合两条不同的兼容音轨，并查询原任务。

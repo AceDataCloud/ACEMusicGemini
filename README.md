@@ -1,5 +1,7 @@
 # ACE Music for Gemini CLI
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/AceMusicMCP`. On an existing installation, run `gemini extensions update ace-music-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 [简体中文](readme/README_zh_Hans.md)
 
 Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task. This Gemini CLI integration connects to the [hosted ACE Music MCP](https://platform.acedata.cloud/documents/mcp-acemusic). You can use the plugin independently of other music integrations.
